@@ -1,0 +1,1498 @@
+[
+  {
+    "theme_id": "campus_life",
+    "theme_en": "Campus Life",
+    "theme_ja": "キャンパスライフ",
+    "subtopics": [
+      {
+        "subtopic_id": "free_time",
+        "name_en": "On‑Campus Free Time",
+        "name_ja": "キャンパスでの空き時間",
+        "questions_en": [
+          "How much free time do students usually have between classes?",
+          "Where do students usually spend their free time on campus?",
+          "What do students often do during free time (e.g., study, eat, talk with friends)?",
+          "Do students usually spend free time alone or with friends?",
+          "How important is free time on campus for relaxing or making friends?"
+        ],
+        "questions_ja": [
+          "授業と授業の間に、学生はふだんどのくらい自由時間がありますか？",
+          "学生はキャンパスのどこで自由時間を過ごすことが多いですか？",
+          "自由時間にはどんなことをする人が多いですか（例：勉強、食事、友達と話す など）？",
+          "自由時間は一人で過ごすことが多いですか、それとも友達と一緒に過ごしますか？",
+          "リラックスや友達づくりのために、キャンパスでの自由時間はどのくらい大切だと思いますか？"
+        ]
+      },
+      {
+        "subtopic_id": "study_spaces",
+        "name_en": "Study Spaces",
+        "name_ja": "勉強する場所",
+        "questions_en": [
+          "Where do students usually study on campus (e.g., library, lounge, cafeteria)?",
+          "How quiet or noisy are common study spaces?",
+          "Do students prefer individual seats or group tables for studying?",
+          "How easy is it to find a place to study during busy times?",
+          "Do students bring food or drinks while studying on campus?"
+        ],
+        "questions_ja": [
+          "学生はキャンパスのどこで勉強することが多いですか（例：図書館、ラウンジ、カフェテリア など）？",
+          "よく使われる勉強スペースは、どのくらい静か／にぎやかですか？",
+          "勉強では個人席とグループ席のどちらを好む人が多いですか？",
+          "混雑している時間帯に、勉強する場所は見つけやすいですか？",
+          "キャンパスで勉強するとき、飲食を持ち込む人は多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "clubs",
+        "name_en": "Clubs and Circles",
+        "name_ja": "クラブ・サークル",
+        "questions_en": [
+          "How common is club or circle participation among students?",
+          "How many hours per week do students usually spend on club activities?",
+          "What types of clubs are popular (e.g., sports, music, volunteering)?",
+          "How easy is it to join or change clubs during the year?",
+          "Do club activities influence students’ friendships or daily schedule?"
+        ],
+        "questions_ja": [
+          "学生のクラブ・サークル参加はどのくらい一般的ですか？",
+          "クラブ活動には、1週間にふだんどのくらい時間を使いますか？",
+          "どんな種類のクラブが人気ですか（例：スポーツ、音楽、ボランティア など）？",
+          "学年の途中でクラブに入ったり、変えたりするのは簡単ですか？",
+          "クラブ活動は、友人関係や日常の予定に影響しますか？"
+        ]
+      },
+      {
+        "subtopic_id": "meals_on_campus",
+        "name_en": "Meals on Campus",
+        "name_ja": "キャンパスでの食事",
+        "questions_en": [
+          "Where do students usually eat on campus (e.g., cafeteria, café, convenience store)?",
+          "Around what time do students usually eat lunch?",
+          "How affordable do students find on‑campus food options?",
+          "Do students prefer quick meals or sitting down with friends?",
+          "How often do students bring their own lunch to campus?"
+        ],
+        "questions_ja": [
+          "学生はキャンパスのどこで食事をとることが多いですか（例：食堂、カフェ、コンビニ など）？",
+          "学生はふだん何時ごろに昼食をとりますか？",
+          "キャンパス内の食事は、学生にとってどのくらい手ごろだと感じられますか？",
+          "短時間で食べるのと、友達と座って食べるのでは、どちらを好む人が多いですか？",
+          "お弁当などを持参する学生はどのくらいいますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "food_habits",
+    "theme_en": "Food & Eating Habits",
+    "theme_ja": "食事と食習慣",
+    "subtopics": [
+      {
+        "subtopic_id": "breakfast",
+        "name_en": "Breakfast Routine",
+        "name_ja": "朝食の習慣",
+        "questions_en": [
+          "How often do students eat breakfast on weekdays?",
+          "What do students usually eat for breakfast?",
+          "Around what time do students usually have breakfast?",
+          "Do students eat at home, on the way, or on campus?",
+          "How important is breakfast for energy and focus at school?"
+        ],
+        "questions_ja": [
+          "平日の朝食は、どのくらいの頻度で食べますか？",
+          "朝食にはふだん何を食べる人が多いですか？",
+          "朝食はふだん何時ごろにとりますか？",
+          "家・移動中・キャンパスのどこで食べる人が多いですか？",
+          "学校でのエネルギーや集中のために、朝食はどのくらい大切だと感じますか？"
+        ]
+      },
+      {
+        "subtopic_id": "snacks",
+        "name_en": "Snacks and Drinks",
+        "name_ja": "軽食と飲み物",
+        "questions_en": [
+          "How often do students buy snacks or drinks during the day?",
+          "What types of snacks are common among students?",
+          "Do students usually bring a water bottle or buy drinks on campus?",
+          "How much do students typically spend on snacks per day?",
+          "Are there common rules about eating or drinking in class buildings?"
+        ],
+        "questions_ja": [
+          "1日の中で、学生はどのくらいの頻度で軽食や飲み物を買いますか？",
+          "学生に一般的な軽食の種類は何ですか？",
+          "水筒を持参する人と、キャンパスで飲み物を買う人はどちらが多いですか？",
+          "軽食には1日あたりどのくらいお金を使うことが多いですか？",
+          "校舎内での飲食に関する共通のルールはありますか？"
+        ]
+      },
+      {
+        "subtopic_id": "diet_preferences",
+        "name_en": "Diet Preferences",
+        "name_ja": "食の好み",
+        "questions_en": [
+          "How common are vegetarian or other dietary preferences among students?",
+          "How easy is it to find menu options that fit different preferences?",
+          "Do students usually check nutrition or ingredients when buying food?",
+          "How often do students try foods from other countries?",
+          "Do students prefer home‑cooked meals or eating out?"
+        ],
+        "questions_ja": [
+          "ベジタリアンなどの食の好み・制限は学生の間でどのくらい一般的ですか？",
+          "さまざまな好みに合うメニューは見つけやすいですか？",
+          "食べ物を買うとき、栄養や原材料を確認する人は多いですか？",
+          "海外の料理を試すことはどのくらいありますか？",
+          "自炊と外食では、どちらを好む人が多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "eating_with_friends",
+        "name_en": "Eating with Friends",
+        "name_ja": "友達との食事",
+        "questions_en": [
+          "How often do students eat with friends during the week?",
+          "Do students prefer small groups or larger groups when eating together?",
+          "How long do students usually spend on a meal with friends?",
+          "Do students split the bill evenly or pay separately?",
+          "Are there common meeting spots for eating together?"
+        ],
+        "questions_ja": [
+          "週のうち、友達と食事をする頻度はどのくらいですか？",
+          "一緒に食べるときは、少人数と大人数のどちらを好む人が多いですか？",
+          "友達との食事に使う時間は、ふだんどのくらいですか？",
+          "支払いは割り勘と個別会計のどちらが一般的ですか？",
+          "一緒に食べるための定番の集合場所はありますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "shopping_spending",
+    "theme_en": "Shopping & Spending",
+    "theme_ja": "買い物とお金の使い方",
+    "subtopics": [
+      {
+        "subtopic_id": "where_to_shop",
+        "name_en": "Where Students Shop",
+        "name_ja": "学生はどこで買い物する？",
+        "questions_en": [
+          "Where do students usually shop for daily items (e.g., convenience store, supermarket)?",
+          "Where do students usually buy clothes or shoes?",
+          "How common is online shopping among students?",
+          "How far do students usually travel for shopping?",
+          "Are secondhand or thrift stores popular among students?"
+        ],
+        "questions_ja": [
+          "日用品は主にどこで買う人が多いですか（例：コンビニ、スーパー など）？",
+          "服や靴はどこで買うことが多いですか？",
+          "オンラインショッピングは学生の間でどのくらい一般的ですか？",
+          "買い物のために、どのくらいの距離を移動することが多いですか？",
+          "リユース・古着店は学生に人気がありますか？"
+        ]
+      },
+      {
+        "subtopic_id": "spending_habits",
+        "name_en": "Spending Habits",
+        "name_ja": "お金の使い方の傾向",
+        "questions_en": [
+          "How often do students plan a monthly budget?",
+          "What do students spend the most money on in a typical week?",
+          "Do students usually compare prices before buying?",
+          "How common is using cashless payment among students?",
+          "Do students save money regularly for future needs?"
+        ],
+        "questions_ja": [
+          "月ごとの予算を立てる学生はどのくらいいますか？",
+          "1週間で最もお金を使う項目は何ですか？",
+          "購入前に価格を比較する人は多いですか？",
+          "キャッシュレス決済は学生の間でどのくらい一般的ですか？",
+          "将来のために定期的に貯金する学生は多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "allowance_income",
+        "name_en": "Allowance and Income",
+        "name_ja": "おこづかい・収入",
+        "questions_en": [
+          "Do students usually receive a monthly allowance from family?",
+          "How common are part‑time jobs among students?",
+          "Around how much do students typically earn per month from part‑time work?",
+          "What do students usually use allowance or income for?",
+          "Do students feel their monthly money is enough for basic needs?"
+        ],
+        "questions_ja": [
+          "家族から月のおこづかいをもらう人はどのくらいいますか？",
+          "学生のアルバイトはどのくらい一般的ですか？",
+          "アルバイトでの月収はおよそどのくらいですか？",
+          "おこづかい・収入は主に何に使われますか？",
+          "基本的な生活に対して、毎月の金額は足りていると感じますか？"
+        ]
+      },
+      {
+        "subtopic_id": "sales_events",
+        "name_en": "Sales and Deals",
+        "name_ja": "セールとお得情報",
+        "questions_en": [
+          "How often do students look for sales or discount days?",
+          "Do students use coupons or student discounts regularly?",
+          "Which times of year have the most popular sales for students?",
+          "Do students follow store apps or social media for deals?",
+          "How much do sales influence students’ buying decisions?"
+        ],
+        "questions_ja": [
+          "セールや割引デーを探す頻度はどのくらいですか？",
+          "クーポンや学割を定期的に使う人は多いですか？",
+          "学生に人気のセール時期はいつですか？",
+          "お得情報のために、店のアプリやSNSをフォローしますか？",
+          "セールは購入の決定にどのくらい影響しますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "communication_friendship",
+    "theme_en": "Communication & Friendship",
+    "theme_ja": "コミュニケーションと友人関係",
+    "subtopics": [
+      {
+        "subtopic_id": "making_friends",
+        "name_en": "Making Friends",
+        "name_ja": "友達づくり",
+        "questions_en": [
+          "Where do students usually meet new friends (e.g., class, clubs, part‑time work)?",
+          "How often do students make friends from other majors or faculties?",
+          "Do students usually exchange social media on the first meeting?",
+          "How long does it typically take to feel close to a new friend?",
+          "Do group projects help students make friends?"
+        ],
+        "questions_ja": [
+          "新しい友達は主にどこで出会いますか（例：授業、クラブ、アルバイト など）？",
+          "他学部・他専攻の友達はどのくらいの頻度でできますか？",
+          "初対面でSNSを交換することは一般的ですか？",
+          "新しい友達と親しく感じるまで、ふだんどのくらい時間がかかりますか？",
+          "グループ課題は友達づくりに役立ちますか？"
+        ]
+      },
+      {
+        "subtopic_id": "teacher_contact",
+        "name_en": "Contact with Teachers",
+        "name_ja": "先生とのやりとり",
+        "questions_en": [
+          "How do students usually contact teachers (e.g., email, LMS, office hours)?",
+          "How quickly do students expect a reply from teachers?",
+          "How comfortable are students asking questions after class?",
+          "Do students meet teachers during office hours?",
+          "Are group messages to teachers common, or mostly individual messages?"
+        ],
+        "questions_ja": [
+          "先生への連絡手段は主に何ですか（例：メール、LMS、オフィスアワー など）？",
+          "先生からの返信は、ふだんどのくらいの早さを期待しますか？",
+          "授業後に質問することに、どのくらい気軽さを感じますか？",
+          "オフィスアワーに先生と会うことはありますか？",
+          "先生への連絡は、グループで送ることと個別で送ることのどちらが多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "communication_style",
+        "name_en": "Communication Style",
+        "name_ja": "コミュニケーションのスタイル",
+        "questions_en": [
+          "How direct or indirect is everyday communication among students?",
+          "How common is small talk before starting a task?",
+          "Do students prefer text messages or voice/video calls?",
+          "How often do students use emojis or stickers in messages?",
+          "How important is politeness in everyday student communication?"
+        ],
+        "questions_ja": [
+          "学生同士の普段の会話は、どのくらい直接的／間接的ですか？",
+          "用事を始める前の世間話はどのくらい一般的ですか？",
+          "連絡はテキストと音声・ビデオ通話のどちらを好む人が多いですか？",
+          "メッセージで絵文字やスタンプを使う頻度はどのくらいですか？",
+          "学生同士のやりとりで、丁寧さはどのくらい重視されますか？"
+        ]
+      },
+      {
+        "subtopic_id": "group_habits",
+        "name_en": "Group Hangout Habits",
+        "name_ja": "友人グループの過ごし方",
+        "questions_en": [
+          "How often do student groups hang out after class?",
+          "What are common places to meet (e.g., café, park, campus lounge)?",
+          "How long do hangouts usually last on weekdays?",
+          "Do students plan in advance or decide spontaneously?",
+          "How common are mixed‑major or international group hangouts?"
+        ],
+        "questions_ja": [
+          "授業後に友人グループで集まる頻度はどのくらいですか？",
+          "よく集まる場所はどこですか（例：カフェ、公園、キャンパスのラウンジ など）？",
+          "平日の集まりは、ふだんどのくらいの時間続きますか？",
+          "事前に計画するのと、その場で決めるのでは、どちらが多いですか？",
+          "学部混在や留学生を含むグループで集まることは一般的ですか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "study_work",
+    "theme_en": "Study & Part‑time Work",
+    "theme_ja": "学習とアルバイト",
+    "subtopics": [
+      {
+        "subtopic_id": "study_routine",
+        "name_en": "Study Routine",
+        "name_ja": "勉強のルーティン",
+        "questions_en": [
+          "How many hours do students usually study outside class on weekdays?",
+          "Do students prefer studying in the morning, afternoon, or evening?",
+          "How common is studying with friends compared to studying alone?",
+          "Do students use planners or apps to manage study time?",
+          "How often do students review notes after each class?"
+        ],
+        "questions_ja": [
+          "平日の授業以外で、学生はどのくらい勉強しますか？",
+          "勉強は朝・昼・夜のどの時間帯を好む人が多いですか？",
+          "一人で勉強するのと、友達と一緒に勉強するのでは、どちらが一般的ですか？",
+          "勉強時間の管理に手帳やアプリを使う人は多いですか？",
+          "授業後にノートを見直す頻度はどのくらいですか？"
+        ]
+      },
+      {
+        "subtopic_id": "part_time_jobs",
+        "name_en": "Part‑time Jobs",
+        "name_ja": "アルバイト",
+        "questions_en": [
+          "How common are part‑time jobs among students during the semester?",
+          "What kinds of part‑time jobs are popular with students?",
+          "How many hours per week do working students usually work?",
+          "Do students feel part‑time jobs help them learn useful skills?",
+          "How do students balance part‑time work and study time?"
+        ],
+        "questions_ja": [
+          "学期中にアルバイトをする学生はどのくらいいますか？",
+          "学生に人気のアルバイトの種類は何ですか？",
+          "アルバイトの勤務時間は、1週間でふだんどのくらいですか？",
+          "アルバイトは役立つスキルの学習に役立つと感じますか？",
+          "アルバイトと勉強時間の両立はどのようにしていますか？"
+        ]
+      },
+      {
+        "subtopic_id": "assignments_projects",
+        "name_en": "Assignments and Projects",
+        "name_ja": "課題とプロジェクト",
+        "questions_en": [
+          "How many assignments do students usually have per week?",
+          "How often are group projects assigned in courses?",
+          "Do students start assignments early or close to the deadline?",
+          "How helpful are peer reviews for improving assignments?",
+          "Do students prefer digital submission or printed submission?"
+        ],
+        "questions_ja": [
+          "1週間に課題はふだんどのくらいありますか？",
+          "授業でグループプロジェクトが出る頻度はどのくらいですか？",
+          "課題は早めに始める人と、締め切り前に集中的に行う人では、どちらが多いですか？",
+          "課題の改善に、ピアレビューはどのくらい役立ちますか？",
+          "提出はデジタルと紙のどちらを好む人が多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "test_preparation",
+        "name_en": "Test Preparation",
+        "name_ja": "テスト勉強",
+        "questions_en": [
+          "How far in advance do students start studying for tests?",
+          "What study methods are common (e.g., practice tests, summaries)?",
+          "Do students study more alone or with peers before tests?",
+          "How much sleep do students usually get before a test day?",
+          "Do students use past test materials if available?"
+        ],
+        "questions_ja": [
+          "テスト勉強はどのくらい前から始める人が多いですか？",
+          "一般的な勉強方法は何ですか（例：過去問、要約作成 など）？",
+          "テスト前は、一人と仲間とではどちらで勉強する人が多いですか？",
+          "テスト前日は、ふだんどのくらい睡眠をとりますか？",
+          "過去の試験資料があれば、利用する人は多いですか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "technology_media",
+    "theme_en": "Technology & Media",
+    "theme_ja": "テクノロジーとメディア",
+    "subtopics": [
+      {
+        "subtopic_id": "phone_use",
+        "name_en": "Phone Use on Campus",
+        "name_ja": "キャンパスでのスマホ利用",
+        "questions_en": [
+          "How often do students use phones between classes?",
+          "What are common phone activities on campus (e.g., messaging, videos)?",
+          "Are there places where phone use is discouraged?",
+          "Do students use phones during study time for academic tasks?",
+          "How often do students charge phones on campus?"
+        ],
+        "questions_ja": [
+          "授業の合間にスマホを使う頻度はどのくらいですか？",
+          "キャンパスでは、スマホでどんなことをする人が多いですか（例：メッセージ、動画 など）？",
+          "スマホ利用が控えられる場所はありますか？",
+          "勉強時間に、学習目的でスマホを使うことはありますか？",
+          "キャンパスでスマホを充電する頻度はどのくらいですか？"
+        ]
+      },
+      {
+        "subtopic_id": "social_media",
+        "name_en": "Social Media Habits",
+        "name_ja": "SNSの使い方",
+        "questions_en": [
+          "Which social media apps are most popular among students?",
+          "How much time do students usually spend on social media per day?",
+          "Do students use social media mainly for news, friends, or entertainment?",
+          "How common are study groups or class chats on social media?",
+          "Do students set screen‑time limits or digital wellness settings?"
+        ],
+        "questions_ja": [
+          "学生に最も人気のあるSNSはどれですか？",
+          "SNSには1日あたりどのくらい時間を使いますか？",
+          "SNSは主にニュース・友達・娯楽のどれに使う人が多いですか？",
+          "SNS上で勉強グループやクラスのチャットはどのくらい一般的ですか？",
+          "スクリーンタイムの制限やデジタル・ウェルビーイング設定を使う人はいますか？"
+        ]
+      },
+      {
+        "subtopic_id": "laptops_apps",
+        "name_en": "Laptops and Study Apps",
+        "name_ja": "ノートPCと学習アプリ",
+        "questions_en": [
+          "How common is bringing a laptop to campus?",
+          "Which apps do students use most for studying?",
+          "Do students prefer digital notes or handwritten notes?",
+          "How often do students collaborate online for assignments?",
+          "Are printing services on campus used frequently?"
+        ],
+        "questions_ja": [
+          "ノートPCをキャンパスに持参するのは一般的ですか？",
+          "学習に最も使うアプリは何ですか？",
+          "ノートはデジタルと手書きのどちらを好む人が多いですか？",
+          "オンラインで課題を共同作業する頻度はどのくらいですか？",
+          "キャンパスのプリントサービスはよく利用されますか？"
+        ]
+      },
+      {
+        "subtopic_id": "news_media",
+        "name_en": "News and Media Sources",
+        "name_ja": "ニュース・メディアの情報源",
+        "questions_en": [
+          "Where do students usually get news (e.g., apps, TV, websites)?",
+          "How often do students check news in a typical day?",
+          "Do students discuss news with friends or classmates?",
+          "How common is following campus or local news?",
+          "Do students compare multiple sources when reading news?"
+        ],
+        "questions_ja": [
+          "学生は主にどこからニュースを得ますか（例：アプリ、テレビ、ウェブ など）？",
+          "ふだん1日にどのくらいニュースを確認しますか？",
+          "友達やクラスメイトとニュースについて話すことはありますか？",
+          "キャンパスや地域のニュースを追うことは一般的ですか？",
+          "ニュースを読むとき、複数の情報源を比較する人は多いですか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "transport_mobility",
+    "theme_en": "Transportation & Daily Movement",
+    "theme_ja": "移動と交通",
+    "subtopics": [
+      {
+        "subtopic_id": "commute_modes",
+        "name_en": "Commute Modes",
+        "name_ja": "通学手段",
+        "questions_en": [
+          "How do students usually commute to campus (e.g., train, bus, car, bike, walk)?",
+          "How long is the typical one‑way commute time?",
+          "How reliable is public transportation for students?",
+          "Do students study or relax during the commute?",
+          "How often do students face delays on the way to campus?"
+        ],
+        "questions_ja": [
+          "学生は主にどの手段で通学しますか（例：電車、バス、車、自転車、徒歩 など）？",
+          "片道の通学時間はふだんどのくらいですか？",
+          "学生にとって公共交通機関の信頼性はどのくらいですか？",
+          "通学中は勉強とリラックスのどちらをする人が多いですか？",
+          "通学中に遅延にあう頻度はどのくらいですか？"
+        ]
+      },
+      {
+        "subtopic_id": "on_campus_movement",
+        "name_en": "Moving Around Campus",
+        "name_ja": "キャンパス内の移動",
+        "questions_en": [
+          "How easy is it to move between buildings on campus?",
+          "Do students usually arrive early or just on time for class?",
+          "How common is using a bike or scooter on campus?",
+          "Are most classrooms close to food or study spaces?",
+          "Do students prefer stairs or elevators when available?"
+        ],
+        "questions_ja": [
+          "キャンパス内で建物間を移動するのはどのくらいスムーズですか？",
+          "授業には早めとぎりぎりのどちらで到着する人が多いですか？",
+          "キャンパスで自転車やスクーターを使うのは一般的ですか？",
+          "多くの教室は飲食や勉強スペースに近いですか？",
+          "階段とエレベーターがある場合、どちらを使う人が多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "weather_effects",
+        "name_en": "Weather and Mobility",
+        "name_ja": "天候と移動",
+        "questions_en": [
+          "How does weather affect students’ commute or daily movement?",
+          "Do students change transportation modes by season?",
+          "How common is carrying an umbrella or weather gear?",
+          "Do students check weather apps before leaving home?",
+          "How do students plan for snow or heavy rain days?"
+        ],
+        "questions_ja": [
+          "天候は通学や日々の移動にどのように影響しますか？",
+          "季節によって交通手段を変えることはありますか？",
+          "傘や防寒具を持ち歩くのはどのくらい一般的ですか？",
+          "外出前に天気アプリを確認する人は多いですか？",
+          "大雪や大雨の日はどのように計画しますか？"
+        ]
+      },
+      {
+        "subtopic_id": "safety_rules",
+        "name_en": "Safety and Rules",
+        "name_ja": "安全とルール",
+        "questions_en": [
+          "Are there common safety rules for bikes or pedestrians near campus?",
+          "How well‑lit are paths and entrances at night?",
+          "Do students prefer walking in groups after dark?",
+          "How often do students use crosswalks or follow signals carefully?",
+          "Are campus shuttles or escort services available and used?"
+        ],
+        "questions_ja": [
+          "キャンパス周辺の自転車や歩行者に関する安全ルールは一般的にありますか？",
+          "夜間の通路や入口の明るさは十分ですか？",
+          "夜は複数人で歩くことを好む学生は多いですか？",
+          "横断歩道や信号を守る習慣はどのくらいありますか？",
+          "キャンパスのシャトルや付き添いサービスは利用されていますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "family_home",
+    "theme_en": "Family & Home Life",
+    "theme_ja": "家族と家庭生活",
+    "subtopics": [
+      {
+        "subtopic_id": "living_situation",
+        "name_en": "Living Situation",
+        "name_ja": "住まいの形態",
+        "questions_en": [
+          "Do students usually live with family, in dorms, or in apartments?",
+          "How common is living with roommates?",
+          "How long is the typical lease or housing contract for students?",
+          "How much time do students spend at home on weekdays?",
+          "Are quiet hours or house rules common in student housing?"
+        ],
+        "questions_ja": [
+          "学生は家族同居、寮、アパートのどれで暮らすことが多いですか？",
+          "ルームメイトと住むことは一般的ですか？",
+          "学生の住居契約期間はふだんどのくらいですか？",
+          "平日に家で過ごす時間はどのくらいですか？",
+          "学生の住まいで、静粛時間やハウスルールは一般的ですか？"
+        ]
+      },
+      {
+        "subtopic_id": "household_roles",
+        "name_en": "Household Roles",
+        "name_ja": "家庭内の役割",
+        "questions_en": [
+          "How are daily chores usually shared among household members?",
+          "How often do students cook or clean for themselves?",
+          "Do students do laundry at home or at shared facilities?",
+          "How often do students eat dinner with family or housemates?",
+          "Are quiet study times respected at home?"
+        ],
+        "questions_ja": [
+          "家庭内の家事は、ふだんどのように分担されていますか？",
+          "学生が自分で料理や掃除をする頻度はどのくらいですか？",
+          "洗濯は自宅と共用施設のどちらで行う人が多いですか？",
+          "家族や同居人と夕食を一緒に食べる頻度はどのくらいですか？",
+          "家での勉強時間は尊重されていますか？"
+        ]
+      },
+      {
+        "subtopic_id": "budget_home",
+        "name_en": "Home Budget and Bills",
+        "name_ja": "家計と光熱費",
+        "questions_en": [
+          "Which home expenses are students most responsible for (e.g., rent, utilities)?",
+          "How do students usually pay bills (e.g., auto‑pay, counter, app)?",
+          "How often do students monitor monthly utility usage?",
+          "Do students try to save energy at home?",
+          "How common is sharing bills among roommates?"
+        ],
+        "questions_ja": [
+          "学生が主に負担する家庭の支出は何ですか（例：家賃、光熱費 など）？",
+          "請求の支払い方法は主に何ですか（例：自動引き落とし、窓口、アプリ など）？",
+          "毎月の光熱費の使用量を確認する頻度はどのくらいですか？",
+          "家で省エネを心がける人は多いですか？",
+          "ルームメイト間で費用を分担することは一般的ですか？"
+        ]
+      },
+      {
+        "subtopic_id": "home_leisure",
+        "name_en": "Leisure at Home",
+        "name_ja": "家での余暇",
+        "questions_en": [
+          "How do students usually relax at home after classes?",
+          "How common are home hobbies such as gaming, reading, or crafts?",
+          "Do students watch shows/movies alone or with others at home?",
+          "How often do students invite friends to their home?",
+          "Do students usually have a quiet space at home for study or hobbies?"
+        ],
+        "questions_ja": [
+          "授業の後、家ではどのようにリラックスすることが多いですか？",
+          "ゲーム・読書・手芸など、家での趣味はどのくらい一般的ですか？",
+          "自宅での番組・映画は一人と複数人のどちらで見ることが多いですか？",
+          "友人を家に招く頻度はどのくらいですか？",
+          "家で勉強や趣味のための静かなスペースはありますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "leisure_travel",
+    "theme_en": "Leisure & Travel",
+    "theme_ja": "余暇と旅行",
+    "subtopics": [
+      {
+        "subtopic_id": "weekend_plans",
+        "name_en": "Weekend Plans",
+        "name_ja": "週末の過ごし方",
+        "questions_en": [
+          "How do students usually spend weekends during the semester?",
+          "How common are day trips or short outings on weekends?",
+          "Do students plan weekends in advance or decide on the day?",
+          "How much time do students spend outdoors on weekends?",
+          "Are part‑time jobs a regular part of weekend schedules?"
+        ],
+        "questions_ja": [
+          "学期中の週末は、ふだんどのように過ごしますか？",
+          "週末の日帰りや短い外出は一般的ですか？",
+          "週末の予定は事前計画と当日決定のどちらが多いですか？",
+          "週末に屋外で過ごす時間はどのくらいですか？",
+          "週末の予定にアルバイトはふだん含まれますか？"
+        ]
+      },
+      {
+        "subtopic_id": "hobbies",
+        "name_en": "Hobbies and Activities",
+        "name_ja": "趣味と活動",
+        "questions_en": [
+          "What hobbies are popular among students?",
+          "How often do students join community or club events?",
+          "Do students prefer indoor or outdoor activities for leisure?",
+          "How much time per week goes to hobbies during the semester?",
+          "Do students try new activities during breaks or holidays?"
+        ],
+        "questions_ja": [
+          "学生に人気の趣味は何ですか？",
+          "地域イベントやクラブ活動への参加頻度はどのくらいですか？",
+          "余暇では屋内活動と屋外活動のどちらを好む人が多いですか？",
+          "学期中、趣味に使う時間は1週間でどのくらいですか？",
+          "休暇中に新しい活動に挑戦する人は多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "travel_breaks",
+        "name_en": "Travel During Breaks",
+        "name_ja": "休暇中の旅行",
+        "questions_en": [
+          "How common is traveling during spring or summer breaks?",
+          "Do students usually travel domestically or internationally?",
+          "How long is a typical student trip during breaks?",
+          "Do students travel with family, friends, or alone more often?",
+          "How do students usually choose destinations (e.g., budget, scenery)?"
+        ],
+        "questions_ja": [
+          "春休み・夏休みに旅行をするのは一般的ですか？",
+          "国内と海外では、どちらへの旅行が多いですか？",
+          "学生の休暇旅行は、ふだんどのくらいの期間ですか？",
+          "旅行は家族・友達・一人のどれが多いですか？",
+          "行き先は（費用・景色など）どのような基準で選ぶことが多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "events_festivals",
+        "name_en": "Events and Festivals",
+        "name_ja": "イベント・祭り",
+        "questions_en": [
+          "How often do students attend local events or festivals?",
+          "What types of events are popular among students?",
+          "Do students go to events with friends or family more often?",
+          "How do students learn about upcoming events?",
+          "Do students buy tickets in advance or on the day?"
+        ],
+        "questions_ja": [
+          "地域のイベントや祭りに参加する頻度はどのくらいですか？",
+          "学生に人気のイベントの種類は何ですか？",
+          "イベントには友達と行くことと家族と行くことのどちらが多いですか？",
+          "イベント情報はどのように知ることが多いですか？",
+          "チケットは事前購入と当日購入のどちらが多いですか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "customs_manners",
+    "theme_en": "Customs & Manners",
+    "theme_ja": "習慣とマナー",
+    "subtopics": [
+      {
+        "subtopic_id": "greetings",
+        "name_en": "Greetings and Politeness",
+        "name_ja": "あいさつと丁寧さ",
+        "questions_en": [
+          "How do students usually greet friends and classmates?",
+          "Do students use titles or first names with teachers?",
+          "How common is saying thank you to staff on campus?",
+          "Do students bow, shake hands, or wave in everyday situations?",
+          "How important is polite language in student interactions?"
+        ],
+        "questions_ja": [
+          "友達やクラスメイトには、ふだんどのようにあいさつしますか？",
+          "先生には敬称と名前のどちらを使うことが多いですか？",
+          "キャンパスの職員に感謝を伝えることはどのくらいありますか？",
+          "日常場面で、おじぎ・握手・手を振る などはどのくらい使いますか？",
+          "学生同士のやりとりで、丁寧な言葉づかいはどのくらい重要ですか？"
+        ]
+      },
+      {
+        "subtopic_id": "time_manners",
+        "name_en": "Time and Punctuality",
+        "name_ja": "時間感覚と時間厳守",
+        "questions_en": [
+          "How early do students usually arrive for class or meetings?",
+          "How common is being a few minutes late among students?",
+          "Do students send a message if they will be late?",
+          "How long do students usually wait if someone is late?",
+          "Are reminders or planners commonly used to be on time?"
+        ],
+        "questions_ja": [
+          "授業やミーティングには、ふだんどのくらい早く到着しますか？",
+          "数分の遅刻は学生の間でどのくらい一般的ですか？",
+          "遅れそうなとき、連絡を入れる人は多いですか？",
+          "相手が遅れた場合、どのくらい待つことが多いですか？",
+          "時間どおりに動くため、リマインダーや手帳はよく使われますか？"
+        ]
+      },
+      {
+        "subtopic_id": "public_spaces",
+        "name_en": "Manners in Public Spaces",
+        "name_ja": "公共の場でのマナー",
+        "questions_en": [
+          "How quiet are students in libraries or study areas?",
+          "How do students handle trash and recycling on campus?",
+          "Do students keep seats for others on buses or trains?",
+          "How common is using headphones in shared spaces?",
+          "Are phone calls avoided in quiet areas?"
+        ],
+        "questions_ja": [
+          "図書館や学習スペースでは、どのくらい静かに過ごしますか？",
+          "キャンパスでのゴミ分別やリサイクルはどのように行われていますか？",
+          "バスや電車で席をゆずることは一般的ですか？",
+          "共有スペースでヘッドフォンを使う習慣はありますか？",
+          "静かな場所での通話は控える傾向がありますか？"
+        ]
+      },
+      {
+        "subtopic_id": "queue_etiquette",
+        "name_en": "Lines and Queues",
+        "name_ja": "列・順番のマナー",
+        "questions_en": [
+          "How common is forming lines at cafeterias or offices?",
+          "Do students keep personal space while waiting in line?",
+          "How do students react if someone skips the line?",
+          "Are there clear signs guiding lines on campus?",
+          "Do students hold places for friends in lines?"
+        ],
+        "questions_ja": [
+          "食堂や窓口で列を作るのは一般的ですか？",
+          "列で待つとき、一定の間隔を保つ人は多いですか？",
+          "割り込みがあった場合、学生はどのように対応しますか？",
+          "キャンパスには列の案内表示がありますか？",
+          "友達のために順番を取っておくことはありますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "health_wellbeing",
+    "theme_en": "Health & Well‑being",
+    "theme_ja": "健康とウェルビーイング",
+    "subtopics": [
+      {
+        "subtopic_id": "sleep_habits",
+        "name_en": "Sleep Habits",
+        "name_ja": "睡眠習慣",
+        "questions_en": [
+          "How many hours do students usually sleep on weekdays?",
+          "Do students keep a regular sleep schedule during the semester?",
+          "How common are naps during the day?",
+          "Do students use phones before sleep?",
+          "How rested do students feel on a typical school day?"
+        ],
+        "questions_ja": [
+          "平日の睡眠時間は、ふだんどのくらいですか？",
+          "学期中に規則的な睡眠リズムを保つ人は多いですか？",
+          "昼寝をする習慣は一般的ですか？",
+          "就寝前にスマホを使う人は多いですか？",
+          "学校のある日に、どのくらい休めたと感じますか？"
+        ]
+      },
+      {
+        "subtopic_id": "exercise",
+        "name_en": "Exercise and Activity",
+        "name_ja": "運動と活動",
+        "questions_en": [
+          "How often do students exercise each week?",
+          "What kinds of exercise are common among students?",
+          "Do students prefer exercising alone or with others?",
+          "Do students use campus gyms or sports facilities?",
+          "How much time do students spend walking daily?"
+        ],
+        "questions_ja": [
+          "学生は週にどのくらい運動しますか？",
+          "学生に一般的な運動の種類は何ですか？",
+          "運動は一人と複数人のどちらを好む人が多いですか？",
+          "キャンパスのジムやスポーツ施設は利用されますか？",
+          "1日あたりどのくらい歩く時間がありますか？"
+        ]
+      },
+      {
+        "subtopic_id": "mental_breaks",
+        "name_en": "Breaks and Stress Care",
+        "name_ja": "休憩とストレス対策",
+        "questions_en": [
+          "How often do students take short breaks while studying?",
+          "What do students usually do to relax during busy weeks?",
+          "Do students talk with friends when they feel stressed?",
+          "Are campus counseling or support services used by students?",
+          "Do students set limits on study time to prevent burnout?"
+        ],
+        "questions_ja": [
+          "勉強中に短い休憩を取る頻度はどのくらいですか？",
+          "忙しい週にはリラックスのために何をする人が多いですか？",
+          "ストレスを感じたとき、友達に話す人は多いですか？",
+          "キャンパスのカウンセリングや支援サービスは利用されていますか？",
+          "燃え尽きを防ぐため、勉強時間に上限を設ける人はいますか？"
+        ]
+      },
+      {
+        "subtopic_id": "food_health",
+        "name_en": "Food and Health Choices",
+        "name_ja": "食と健康の選択",
+        "questions_en": [
+          "How often do students choose balanced meals during the week?",
+          "Do students check calories or nutrition information?",
+          "How common is choosing low‑sugar or low‑salt options?",
+          "Do students drink water regularly during the day?",
+          "How often do students eat late at night?"
+        ],
+        "questions_ja": [
+          "週の中で、バランスのよい食事を選ぶ頻度はどのくらいですか？",
+          "カロリーや栄養表示を確認する人は多いですか？",
+          "低糖・減塩などの選択をすることは一般的ですか？",
+          "1日の中で水分をこまめにとる人は多いですか？",
+          "深夜に食事をとる頻度はどのくらいですか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "time_management",
+    "theme_en": "Time Management",
+    "theme_ja": "時間管理",
+    "subtopics": [
+      {
+        "subtopic_id": "daily_schedule",
+        "name_en": "Daily Schedule",
+        "name_ja": "1日のスケジュール",
+        "questions_en": [
+          "What time do students usually start their day on weekdays?",
+          "When do students usually finish classes or campus activities?",
+          "How much free time do students have in the evening?",
+          "Do students plan the next day the night before?",
+          "How often do schedules change suddenly during the week?"
+        ],
+        "questions_ja": [
+          "平日はふだん何時に1日を始めますか？",
+          "授業やキャンパス活動はふだん何時ごろに終わりますか？",
+          "夕方から夜にかけての自由時間はどのくらいありますか？",
+          "前日の夜に翌日の予定を立てますか？",
+          "週の中で急な予定変更はどのくらい起こりますか？"
+        ]
+      },
+      {
+        "subtopic_id": "planning_tools",
+        "name_en": "Planning Tools",
+        "name_ja": "予定管理ツール",
+        "questions_en": [
+          "Which tools do students use to manage time (e.g., phone calendar, paper planner)?",
+          "How often do students set reminders for tasks or events?",
+          "Do students track deadlines in one place or many places?",
+          "How often do students review weekly goals?",
+          "Do students share calendars with friends or project members?"
+        ],
+        "questions_ja": [
+          "時間管理に使う主なツールは何ですか（例：スマホのカレンダー、紙の手帳 など）？",
+          "タスクやイベントのリマインダーを設定する頻度はどのくらいですか？",
+          "締め切りは一箇所で管理しますか、それとも複数で管理しますか？",
+          "週の目標を見直す頻度はどのくらいですか？",
+          "友人やプロジェクトメンバーとカレンダーを共有しますか？"
+        ]
+      },
+      {
+        "subtopic_id": "procrastination",
+        "name_en": "Avoiding Procrastination",
+        "name_ja": "先延ばし対策",
+        "questions_en": [
+          "How common is last‑minute work among students?",
+          "Do students break tasks into smaller steps to start earlier?",
+          "How often do students set mini‑deadlines for themselves?",
+          "Do students study in a place with fewer distractions?",
+          "Do students reward themselves after finishing tasks?"
+        ],
+        "questions_ja": [
+          "締め切り直前の作業はどのくらい一般的ですか？",
+          "早く始めるために、タスクを小さく分ける人は多いですか？",
+          "自分用の小さな締め切りを設定する頻度はどのくらいですか？",
+          "気が散りにくい場所で勉強する人は多いですか？",
+          "タスクを終えた後に自分へのごほうびを用意しますか？"
+        ]
+      },
+      {
+        "subtopic_id": "work_life_balance",
+        "name_en": "Study–Life Balance",
+        "name_ja": "勉強と生活のバランス",
+        "questions_en": [
+          "How do students balance study time with rest or hobbies?",
+          "How often do students schedule time with friends or family?",
+          "Do students prefer a full schedule or a lighter schedule?",
+          "How often do students take breaks to prevent fatigue?",
+          "Do students adjust schedules during exam weeks?"
+        ],
+        "questions_ja": [
+          "勉強時間と休息・趣味のバランスはどのように取りますか？",
+          "友人や家族との時間を予定に入れる頻度はどのくらいですか？",
+          "びっしりの予定とゆとりのある予定では、どちらを好む人が多いですか？",
+          "疲れを防ぐための休憩はどのくらいの頻度で取りますか？",
+          "試験週には予定をどのように調整しますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "career_future",
+    "theme_en": "Career & Future Plans",
+    "theme_ja": "キャリアと将来の計画",
+    "subtopics": [
+      {
+        "subtopic_id": "job_hunting_internships",
+        "name_en": "Job Hunting & Internships",
+        "name_ja": "就職活動とインターン",
+        "questions_en": [
+          "How common are internships among students in your area?",
+          "When do students usually start job hunting activities?",
+          "Which sources do students use to find opportunities (e.g., school site, job boards)?",
+          "How often do students attend career fairs or company sessions?",
+          "Do students prefer large companies, small companies, or public sector jobs?"
+        ],
+        "questions_ja": [
+          "あなたの地域では、学生のインターンシップはどのくらい一般的ですか？",
+          "就職活動はふつういつごろから始めますか？",
+          "情報収集は主にどのような手段を使いますか（例：大学サイト、求人サイト など）？",
+          "キャリアフェアや企業説明会への参加頻度はどのくらいですか？",
+          "大企業・中小企業・公的機関のうち、どのタイプを希望する人が多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "career_goals",
+        "name_en": "Career Goals",
+        "name_ja": "キャリア目標",
+        "questions_en": [
+          "Do students have short‑term career goals for the next 1–2 years?",
+          "How often do students talk with advisors or mentors about careers?",
+          "Do students prioritize salary, stability, or interest when choosing careers?",
+          "How important is location when considering future work?",
+          "Do students plan to work domestically or consider working abroad?"
+        ],
+        "questions_ja": [
+          "1～2年先の短期的なキャリア目標を持つ学生はいますか？",
+          "キャリアについて、アドバイザーやメンターに相談する頻度はどのくらいですか？",
+          "職業選択で重視するのは、給与・安定・興味のどれが多いですか？",
+          "将来の勤務先を考えるとき、場所（地域）はどのくらい重要ですか？",
+          "国内勤務と海外勤務では、どちらを考える学生が多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "resumes_interviews",
+        "name_en": "Resumes & Interviews",
+        "name_ja": "履歴書と面接",
+        "questions_en": [
+          "How do students usually prepare resumes or CVs?",
+          "How common is practice interviewing with friends or career centers?",
+          "Do students tailor resumes for each application?",
+          "How important are extracurriculars or volunteer work on resumes?",
+          "Do students collect recommendation letters during school?"
+        ],
+        "questions_ja": [
+          "履歴書・CVの準備はふだんどのように行いますか？",
+          "模擬面接を友人やキャリアセンターで行うことは一般的ですか？",
+          "応募ごとに履歴書をカスタマイズする人は多いですか？",
+          "履歴書で、課外活動やボランティアはどのくらい重視されますか？",
+          "在学中に推薦状を集める学生はいますか？"
+        ]
+      },
+      {
+        "subtopic_id": "work_life_expectations",
+        "name_en": "Work–Life Expectations",
+        "name_ja": "仕事と生活の期待",
+        "questions_en": [
+          "What work hours do students expect in their first full‑time job?",
+          "How important is work–life balance when choosing a job?",
+          "Do students expect remote or hybrid work options?",
+          "How important are benefits such as vacation or health plans?",
+          "Do students plan to change jobs within the first few years?"
+        ],
+        "questions_ja": [
+          "初めての正社員の仕事で想定する労働時間はどのくらいですか？",
+          "仕事選びでワーク・ライフ・バランスはどのくらい重要ですか？",
+          "リモートワークやハイブリッド勤務を期待する人はいますか？",
+          "休暇や医療などの福利厚生はどのくらい重要ですか？",
+          "入社後数年以内に転職を考える人はいますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "fashion_style",
+    "theme_en": "Fashion & Personal Style",
+    "theme_ja": "ファッションと自己表現",
+    "subtopics": [
+      {
+        "subtopic_id": "everyday_fashion",
+        "name_en": "Everyday Fashion",
+        "name_ja": "日常のファッション",
+        "questions_en": [
+          "What clothing styles are common for classes?",
+          "How often do students follow trends versus timeless styles?",
+          "Do students choose outfits mainly for comfort or appearance?",
+          "How common are secondhand or sustainable fashion choices?",
+          "Do seasons strongly change daily fashion choices?"
+        ],
+        "questions_ja": [
+          "授業に行くときの一般的な服装はどのようなスタイルですか？",
+          "流行と定番では、どちらを選ぶ人が多いですか？",
+          "服装は主に着心地と見た目のどちらを重視しますか？",
+          "古着やサステナブルな選択は一般的ですか？",
+          "季節によって日常のファッションはどのくらい変わりますか？"
+        ]
+      },
+      {
+        "subtopic_id": "accessories",
+        "name_en": "Accessories",
+        "name_ja": "アクセサリー",
+        "questions_en": [
+          "Which accessories are common among students (e.g., bags, hats, jewelry)?",
+          "Do students choose accessories for practicality or style?",
+          "How often do students change accessories by season or occasion?",
+          "Are campus or club badges/pins commonly worn?",
+          "Do students buy accessories online or in stores more often?"
+        ],
+        "questions_ja": [
+          "学生に一般的なアクセサリーは何ですか（例：バッグ、帽子、アクセサリー など）？",
+          "アクセサリー選びは実用性とデザインのどちらを重視しますか？",
+          "季節や場面によってアクセサリーを替える頻度はどのくらいですか？",
+          "キャンパスやクラブのバッジ・ピンを着けることはありますか？",
+          "アクセサリーはオンラインと店舗のどちらで買うことが多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "seasonal_styles",
+        "name_en": "Seasonal Styles",
+        "name_ja": "季節のスタイル",
+        "questions_en": [
+          "How do clothing choices change by season?",
+          "Which items are essential for winter or summer on campus?",
+          "Do students prefer layers or single heavy items in winter?",
+          "How common are raincoats or boots during rainy seasons?",
+          "Do students buy new items each season or reuse previous ones?"
+        ],
+        "questions_ja": [
+          "季節によって服装の選び方はどのように変わりますか？",
+          "冬・夏のキャンパスで必須のアイテムは何ですか？",
+          "冬は重ね着と厚手の一枚ではどちらを好む人が多いですか？",
+          "雨の季節にレインコートやブーツを使う人は多いですか？",
+          "季節ごとに新しいものを買うのと前年のものを使うのでは、どちらが多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "dress_codes_uniforms",
+        "name_en": "Dress Codes & Uniforms",
+        "name_ja": "ドレスコードと制服",
+        "questions_en": [
+          "Are there dress expectations for certain classes or events?",
+          "How common are uniforms for part‑time jobs?",
+          "Do students change outfits for club activities or sports?",
+          "How do students feel about dress codes when they exist?",
+          "Do students keep separate clothes for campus and off‑campus activities?"
+        ],
+        "questions_ja": [
+          "特定の授業やイベントで服装の期待はありますか？",
+          "アルバイトで制服はどのくらい一般的ですか？",
+          "クラブ活動やスポーツで着替えることは多いですか？",
+          "ドレスコードがある場合、その受け止め方はどうですか？",
+          "キャンパス用と私生活用で服を分ける人はいますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "future_society",
+    "theme_en": "Future & Society",
+    "theme_ja": "将来と社会",
+    "subtopics": [
+      {
+        "subtopic_id": "future_lifestyle",
+        "name_en": "Future Lifestyle",
+        "name_ja": "将来の生活像",
+        "questions_en": [
+          "Where do students imagine living in the future (city, suburb, countryside)?",
+          "What kind of home do students hope to live in?",
+          "How do students imagine balancing work and personal life?",
+          "How important is community or neighborhood in future plans?",
+          "Do students expect to live alone, with family, or with roommates?"
+        ],
+        "questions_ja": [
+          "将来はどこで暮らしたいと考えますか（都市・郊外・地方など）？",
+          "どのような住まいに住みたいと考えますか？",
+          "仕事と私生活のバランスはどのように描いていますか？",
+          "将来計画において、地域コミュニティの重要性はどのくらいですか？",
+          "将来は一人暮らし・家族・ルームメイトのどれを想定していますか？"
+        ]
+      },
+      {
+        "subtopic_id": "technology_future",
+        "name_en": "Technology in Daily Life",
+        "name_ja": "日常生活のテクノロジー",
+        "questions_en": [
+          "Which technologies do students expect to use more in daily life?",
+          "How do students think technology will support study or work?",
+          "Do students expect more automation in home tasks?",
+          "How important is digital privacy in future life planning?",
+          "Do students expect to own fewer or more devices in the future?"
+        ],
+        "questions_ja": [
+          "今後、日常生活でより多く使うと予想する技術は何ですか？",
+          "学習や仕事でテクノロジーはどのように役立つと考えますか？",
+          "家庭内の作業は今後さらに自動化されると思いますか？",
+          "将来設計でデジタルプライバシーはどのくらい重要ですか？",
+          "将来は所有するデバイスが今より増えると思いますか、減ると思いますか？"
+        ]
+      },
+      {
+        "subtopic_id": "future_of_work",
+        "name_en": "Work of the Future",
+        "name_ja": "未来の働き方",
+        "questions_en": [
+          "Which jobs do students think will grow in the future?",
+          "Do students expect more remote or hybrid work?",
+          "How important are new skills (e.g., data, languages) for future work?",
+          "How often do students plan to update skills after graduation?",
+          "Do students expect multiple career changes in a lifetime?"
+        ],
+        "questions_ja": [
+          "将来、成長すると考える職種は何ですか？",
+          "今後、リモートやハイブリッド勤務は増えると思いますか？",
+          "将来の仕事で新しいスキル（例：データ、言語）はどのくらい重要ですか？",
+          "卒業後にスキルを更新する頻度はどのくらいと考えますか？",
+          "一生の中で複数回のキャリアチェンジを想定しますか？"
+        ]
+      },
+      {
+        "subtopic_id": "personal_dreams",
+        "name_en": "Personal Dreams (General)",
+        "name_ja": "将来の希望（一般）",
+        "questions_en": [
+          "What kind of life do students hope to build in the long term?",
+          "How important is continued learning in their future plans?",
+          "Do students imagine living in different countries at some point?",
+          "How important is helping family or community in their future goals?",
+          "Do students prefer stability or variety in future experiences?"
+        ],
+        "questions_ja": [
+          "長期的にどのような生活を築きたいと考えますか？",
+          "将来計画において、学び続けることはどのくらい重要ですか？",
+          "将来、他の国で生活することを考えますか？",
+          "家族や地域への貢献は将来の目標でどのくらい重要ですか？",
+          "将来の経験では、安定と多様性のどちらを重視しますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "hobbies_interests",
+    "theme_en": "Hobbies & Interests",
+    "theme_ja": "趣味と関心",
+    "subtopics": [
+      {
+        "subtopic_id": "creative_hobbies",
+        "name_en": "Creative Hobbies",
+        "name_ja": "創作系の趣味",
+        "questions_en": [
+          "Which creative hobbies are popular (e.g., music, drawing, crafts)?",
+          "How often do students practice creative hobbies each week?",
+          "Do students share their creations with friends or online?",
+          "How common are campus clubs for creative hobbies?",
+          "Do students take lessons or learn by themselves?"
+        ],
+        "questions_ja": [
+          "音楽・絵・手芸など、人気の創作系の趣味は何ですか？",
+          "創作の趣味は週にどのくらい取り組みますか？",
+          "作品を友達やオンラインで共有することはありますか？",
+          "創作系の趣味に関するキャンパスクラブは一般的ですか？",
+          "レッスンを受ける人と独学の人ではどちらが多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "physical_activities",
+        "name_en": "Physical Activities",
+        "name_ja": "身体活動",
+        "questions_en": [
+          "Which physical activities are common (e.g., running, gym, dance)?",
+          "How often do students exercise with friends versus alone?",
+          "Do students join intramural or casual sports groups?",
+          "How accessible are sports facilities for students?",
+          "Do students track activity with apps or devices?"
+        ],
+        "questions_ja": [
+          "ランニング・ジム・ダンスなど、一般的な身体活動は何ですか？",
+          "運動は友人と一緒と一人ではどちらが多いですか？",
+          "学内リーグやカジュアルなスポーツグループに参加しますか？",
+          "学生にとってスポーツ施設の利用しやすさはどうですか？",
+          "アプリやデバイスで活動量を記録する人はいますか？"
+        ]
+      },
+      {
+        "subtopic_id": "cultural_interests",
+        "name_en": "Cultural Interests",
+        "name_ja": "文化的な関心",
+        "questions_en": [
+          "How often do students read books or manga?",
+          "How common is visiting museums, galleries, or cultural events?",
+          "Do students prefer local culture or global pop culture?",
+          "How much time do students spend on creative media each week?",
+          "Do students discuss culture with friends or online communities?"
+        ],
+        "questions_ja": [
+          "本やマンガを読む頻度はどのくらいですか？",
+          "美術館・博物館・文化イベントに行くことは一般的ですか？",
+          "地域文化と世界のポップカルチャーではどちらをよく楽しみますか？",
+          "創作系メディアに週あたりどのくらい時間を使いますか？",
+          "文化について友人やオンラインコミュニティで話しますか？"
+        ]
+      },
+      {
+        "subtopic_id": "learning_selfdev",
+        "name_en": "Learning & Self‑development",
+        "name_ja": "学びと自己成長",
+        "questions_en": [
+          "What new skills are students trying to learn (e.g., languages, coding)?",
+          "How often do students use online courses or tutorials?",
+          "Do students set personal learning goals each term?",
+          "How common is practicing skills with friends or groups?",
+          "Do students keep a portfolio or record of progress?"
+        ],
+        "questions_ja": [
+          "学生が学ぼうとしている新しいスキルは何ですか（例：語学、プログラミング など）？",
+          "オンライン講座やチュートリアルの利用頻度はどのくらいですか？",
+          "学期ごとに個人の学習目標を立てる人はいますか？",
+          "友人やグループでスキル練習をすることは一般的ですか？",
+          "成果物や進捗記録を残す人はいますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "entertainment_pop",
+    "theme_en": "Entertainment & Pop Culture",
+    "theme_ja": "エンターテインメントとポップカルチャー",
+    "subtopics": [
+      {
+        "subtopic_id": "tv_streaming",
+        "name_en": "TV & Streaming",
+        "name_ja": "テレビと配信",
+        "questions_en": [
+          "Which streaming platforms are common among students?",
+          "How much time do students spend watching per day or week?",
+          "Do students watch alone or with friends more often?",
+          "How common is watching shows in English or with subtitles?",
+          "Do students follow seasonal series or binge watch older shows?"
+        ],
+        "questions_ja": [
+          "学生に一般的な配信サービスはどれですか？",
+          "1日または1週間で視聴に使う時間はどのくらいですか？",
+          "一人で見るのと友人と見るのでは、どちらが多いですか？",
+          "英語作品や字幕付きで視聴することは一般的ですか？",
+          "最新作を追うのと過去作品をまとめて見るのでは、どちらが多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "music_concerts",
+        "name_en": "Music & Concerts",
+        "name_ja": "音楽とコンサート",
+        "questions_en": [
+          "Which music genres are popular among students?",
+          "How often do students go to live concerts or campus events?",
+          "Do students listen to music while studying?",
+          "How common is making or recording music among students?",
+          "Do students use streaming playlists or buy albums?"
+        ],
+        "questions_ja": [
+          "学生に人気の音楽ジャンルは何ですか？",
+          "ライブや学内イベントに行く頻度はどのくらいですか？",
+          "勉強中に音楽を聴く人は多いですか？",
+          "音楽制作や録音をする学生はいますか？",
+          "音楽は配信のプレイリストとアルバム購入のどちらが多いですか？"
+        ]
+      },
+      {
+        "subtopic_id": "movies_anime",
+        "name_en": "Movies & Anime",
+        "name_ja": "映画とアニメ",
+        "questions_en": [
+          "How often do students go to cinemas versus watching at home?",
+          "Do students prefer international or domestic films/anime?",
+          "How common is watching with subtitles or dubbing?",
+          "Do students discuss movies/anime with friends after watching?",
+          "Do students follow directors, studios, or franchises?"
+        ],
+        "questions_ja": [
+          "映画館に行く頻度と自宅視聴の頻度はどのくらいですか？",
+          "海外作品と国内作品では、どちらをよく見ますか？",
+          "字幕と吹き替えでは、どちらで見ることが多いですか？",
+          "視聴後に友人と作品について話すことはありますか？",
+          "監督・スタジオ・シリーズを追う人はいますか？"
+        ]
+      },
+      {
+        "subtopic_id": "games_online",
+        "name_en": "Games & Online Entertainment",
+        "name_ja": "ゲームとオンライン娯楽",
+        "questions_en": [
+          "Which types of games are popular (e.g., mobile, console, PC)?",
+          "How often do students play alone versus with others online?",
+          "Do students watch game streams or esports events?",
+          "How much time per week goes to gaming or online entertainment?",
+          "Do students spend money on games or in‑app purchases?"
+        ],
+        "questions_ja": [
+          "人気のゲームのタイプは何ですか（例：スマホ、コンソール、PC）？",
+          "ゲームは一人とオンラインで他者とでは、どちらが多いですか？",
+          "ゲーム配信やeスポーツを視聴する人はいますか？",
+          "週あたりゲームやオンライン娯楽に使う時間はどのくらいですか？",
+          "ゲームやアプリ内課金にお金を使う人はいますか？"
+        ]
+      }
+    ]
+  },
+  {
+    "theme_id": "family_activities_comm",
+    "theme_en": "Family Activities & Communication",
+    "theme_ja": "家族の活動と交流",
+    "subtopics": [
+      {
+        "subtopic_id": "family_outings",
+        "name_en": "Family Outings",
+        "name_ja": "家族での外出",
+        "questions_en": [
+          "How often do families go out together on weekends?",
+          "What are common outing places (e.g., parks, malls, restaurants)?",
+          "How long do family outings usually last?",
+          "Do families plan outings in advance or decide on the day?",
+          "Do families invite relatives or friends to join outings?"
+        ],
+        "questions_ja": [
+          "週末に家族で外出する頻度はどのくらいですか？",
+          "よく行く外出先はどこですか（例：公園、ショッピングモール、レストラン など）？",
+          "家族での外出はふだんどのくらいの時間続きますか？",
+          "外出は事前に計画するのと当日に決めるのでは、どちらが多いですか？",
+          "親せきや友人を外出に誘うことはありますか？"
+        ]
+      },
+      {
+        "subtopic_id": "meals_conversations",
+        "name_en": "Meals & Conversations",
+        "name_ja": "食事と会話",
+        "questions_en": [
+          "How often do family members eat dinner together during the week?",
+          "Do families have regular times for talking at home?",
+          "What topics are common during family conversations?",
+          "Do families put away phones during meals?",
+          "Do families celebrate small events with special meals at home?"
+        ],
+        "questions_ja": [
+          "平日に家族で夕食を一緒に食べる頻度はどのくらいですか？",
+          "家庭で定期的に話をする時間はありますか？",
+          "家族の会話でよく話題になるのは何ですか？",
+          "食事中にスマホを置く習慣はありますか？",
+          "家で小さなお祝いを特別な食事で行うことはありますか？"
+        ]
+      },
+      {
+        "subtopic_id": "celebrations_holidays",
+        "name_en": "Celebrations & Holidays",
+        "name_ja": "お祝いと休日",
+        "questions_en": [
+          "Which celebrations are common in families each year?",
+          "How do families usually celebrate birthdays or milestones?",
+          "Do families visit relatives during holidays?",
+          "Do families exchange gifts on special days?",
+          "How important are shared traditions in family life?"
+        ],
+        "questions_ja": [
+          "家庭で毎年行う一般的なお祝いは何ですか？",
+          "誕生日や節目はふだんどのように祝いますか？",
+          "休日に親せきを訪ねることはありますか？",
+          "特別な日にプレゼントを贈り合う習慣はありますか？",
+          "家族の生活で共通の伝統はどのくらい重要ですか？"
+        ]
+      },
+      {
+        "subtopic_id": "staying_in_touch",
+        "name_en": "Staying in Touch",
+        "name_ja": "連絡の取り方",
+        "questions_en": [
+          "How do family members keep in touch (e.g., calls, messages, video)?",
+          "How often do students contact family during the week?",
+          "Do families have shared group chats?",
+          "Do students visit family regularly during the semester?",
+          "How do families handle time‑zone differences if living apart?"
+        ],
+        "questions_ja": [
+          "家族同士の連絡手段は主に何ですか（例：通話、メッセージ、ビデオ など）？",
+          "学期中、家族と連絡を取る頻度はどのくらいですか？",
+          "家族のグループチャットはありますか？",
+          "学期中に家族を定期的に訪ねますか？",
+          "離れて暮らす場合、時差への対応はどのようにしていますか？"
+        ]
+      }
+    ]
+  }
+]
+
+

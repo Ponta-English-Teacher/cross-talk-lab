@@ -40,3 +40,74 @@ a {
     color-scheme: dark;
   }
 }
+:root {
+  --radius: 12px;
+  --card-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  --card-border: 1px solid rgba(0,0,0,0.08);
+  --accent: #2b7cff; /* Hokusei-ish calm blue */
+}
+
+/* Use our fonts everywhere */
+body {
+  font-family: var(--font-inter), var(--font-notojp), system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans JP", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  color: #1a1a1a;
+}
+
+/* Soft gradient background + centered content column */
+.bg-wrap {
+  min-height: 100svh;
+  background:
+    radial-gradient(1200px 600px at 100% -50%, rgba(43,124,255,0.08), transparent 60%),
+    radial-gradient(1000px 600px at -10% 120%, rgba(43,124,255,0.08), transparent 60%),
+    linear-gradient(#fafbfd, #f7f9ff);
+}
+.page-wrap {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 20px 40px;
+}
+
+/* Make all buttons look like neat cards by default */
+button {
+  transition: transform 120ms ease, box-shadow 120ms ease, border-color 120ms ease, background-color 120ms ease;
+  border-radius: var(--radius);
+}
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--card-shadow);
+  border-color: rgba(0,0,0,0.12);
+}
+
+/* Language toggle pill */
+.lang-toggle {
+  background: white;
+  border: var(--card-border);
+  border-radius: 999px;
+  padding: 6px 14px;
+}
+.lang-toggle:hover {
+  box-shadow: var(--card-shadow);
+}
+
+/* Headings */
+h1, h2 {
+  letter-spacing: 0.2px;
+}
+
+/* Small helper for a nicer header block if we add one later */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.brand {
+  font-weight: 700;
+  font-size: 18px;
+  color: #0b2a64;
+}
+.tagline {
+  color: #5a6a85;
+  font-size: 13px;
+}
+
